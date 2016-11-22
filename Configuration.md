@@ -1,6 +1,6 @@
 Details on the configuration possibilities can be found in the [CDO Wiki](http://wiki.eclipse.org/CDO/Server_Configuration_Reference). This page will just given an example configuration.
 
-The configuration file has to be placed in the `config` folder next to the eclipse binary and has to be named `cdo-server.xml`.
+The configuration file has to be placed in the `configuration` folder next to the server binary and has to be named `cdo-server.xml`.
 
 You can use the configuration example below as a starting point for your own configuration.
 * The configuration uses a H2 database located in the `cdo-storage` folder
