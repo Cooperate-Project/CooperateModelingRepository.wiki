@@ -37,6 +37,7 @@ In order to install the model repository, please adhere to the following steps:
 		<initialPackage nsURI="http://www.eclipse.org/gmf/runtime/1.0.2/notation"/>
 		<initialPackage nsURI="http://www.eclipse.org/uml2/5.0.0/UML"/>
 		<initialPackage nsURI="http://www.cooperateproject.de/modeling/textual/cls/Cls"/>
+		<initialPackage nsURI="http://www.cooperateproject.de/modeling/textual/usecase/Usecase"/>
 		<initialPackage nsURI="http://www.eclipse.org/emf/2002/Ecore"/>
 
 		<store type="db">
